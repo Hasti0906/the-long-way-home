@@ -1,0 +1,18 @@
+# Dependencies & build output
+node_modules/
+dist/
+
+# Keep full print-resolution 250MB+ original artwork strictly local (web uses lightweight .webp in public/assets/)
+art-originals/
+
+# Local Windows desktop launcher helpers (machine-specific paths)
+launch-my-cv.ps1
+launch-my-cv.vbs
+
+# Temporary bundled script artifacts
+scripts/*.cjs
+
+# Logs & OS clutter
+*.log
+.DS_Store
+Thumbs.db

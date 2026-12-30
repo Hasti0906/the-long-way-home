@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 225" width="960" height="225" role="img" aria-label="The Long Way Home Architecture: React Tabletop UI and Web Audio SFX connected to Pure Deterministic Rules Engine, Exact Expectimax Dice Solver, and Evolutionary Self-Play Training Suite">
+  <defs>
+    <linearGradient id="skyWisteria" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#173466" />
+      <stop offset="55%" stop-color="#2D4C96" />
+      <stop offset="100%" stop-color="#4A3B82" />
+    </linearGradient>
+    <linearGradient id="accentRule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2DD4BF" />
+      <stop offset="35%" stop-color="#60A5FA" />
+      <stop offset="70%" stop-color="#A78BFA" />
+      <stop offset="100%" stop-color="#F5B759" />
+    </linearGradient>
+    <marker id="skyArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#FDE68A" />
+    </marker>
+    <style>
+      .eyebrow { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.7px; fill: #FDE68A; }
+      .pill { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 10px; font-weight: 700; letter-spacing: 0.8px; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 14.5px; font-weight: 700; fill: #FDFCFF; }
+      .path { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10.5px; fill: #FDE68A; }
+      .sub { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 11.2px; fill: #E2E8F0; }
+      .card { fill: #152852; fill-opacity: 0.9; stroke: #60A5FA; stroke-opacity: 0.45; stroke-width: 1.25; }
+      .card-hi { fill: #1B2F60; fill-opacity: 0.94; stroke: #F5B759; stroke-opacity: 0.8; stroke-width: 1.45; }
+    </style>
+  </defs>
+
+  <!-- Outer Sky & Wisteria container -->
+  <rect x="4" y="4" width="952" height="217" rx="14" fill="url(#skyWisteria)" stroke="#A78BFA" stroke-opacity="0.55" stroke-width="1.5" />
+  <rect x="37" y="34" width="886" height="1.8" fill="url(#accentRule)" opacity="0.8" />
+  <text x="480" y="25" text-anchor="middle" class="eyebrow">THE LONG WAY HOME · ENGINE, EXPECTIMAX AI &amp; SELF-PLAY ARCHITECTURE</text>
+
+  <!-- Layer 1: Tabletop UI & SFX -->
+  <rect x="37" y="50" width="202" height="150" rx="10" class="card" />
+  <rect x="85" y="62" width="106" height="18" rx="9" fill="#0F3A47" stroke="#2DD4BF" stroke-width="1" />
+  <text x="138" y="74.5" text-anchor="middle" class="pill" fill="#99F6E4">TABLETOP UI</text>
+  <text x="138" y="102" text-anchor="middle" class="title">React + Web Audio</text>
+  <text x="138" y="120" text-anchor="middle" class="path">src/components/ · sfx.ts</text>
+  <text x="138" y="144" text-anchor="middle" class="sub">75 WebP Slice-of-Life Cards</text>
+  <text x="138" y="162" text-anchor="middle" class="sub">Drifting Petals &amp; Dice Tray</text>
+  <text x="138" y="180" text-anchor="middle" class="sub">Synthesized Tabletop SFX</text>
+
+  <!-- Arrow 1 <-> 2 -->
+  <line x1="242" y1="125" x2="262" y2="125" stroke="#FDE68A" stroke-width="2" marker-end="url(#skyArrow)" />
+
+  <!-- Layer 2: Rules Engine -->
+  <rect x="265" y="50" width="202" height="150" rx="10" class="card" />
+  <rect x="310" y="62" width="112" height="18" rx="9" fill="#172554" stroke="#60A5FA" stroke-width="1" />
+  <text x="366" y="74.5" text-anchor="middle" class="pill" fill="#BAE6FD">RULES ENGINE</text>
+  <text x="366" y="102" text-anchor="middle" class="title">Deterministic TS</text>
+  <text x="366" y="120" text-anchor="middle" class="path">src/engine/</text>
+  <text x="366" y="144" text-anchor="middle" class="sub">Seeded RNG &amp; 4-Age Flow</text>
+  <text x="366" y="162" text-anchor="middle" class="sub">Stacking, Luck &amp; Abilities</text>
+  <text x="366" y="180" text-anchor="middle" class="sub">Triangular Scoring &amp; Vitest</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="470" y1="125" x2="490" y2="125" stroke="#FDE68A" stroke-width="2" marker-end="url(#skyArrow)" />
+
+  <!-- Layer 3: Expectimax AI -->
+  <rect x="493" y="50" width="202" height="150" rx="10" class="card-hi" />
+  <rect x="537" y="62" width="114" height="18" rx="9" fill="#2E1065" stroke="#A78BFA" stroke-width="1" />
+  <text x="594" y="74.5" text-anchor="middle" class="pill" fill="#DDD6FE">EXPECTIMAX AI</text>
+  <text x="594" y="102" text-anchor="middle" class="title">Exact Dice Solver</text>
+  <text x="594" y="120" text-anchor="middle" class="path">src/ai/</text>
+  <text x="594" y="144" text-anchor="middle" class="sub">Exact Multinomial (~1 ms)</text>
+  <text x="594" y="162" text-anchor="middle" class="sub">2-Step Master Lookahead</text>
+  <text x="594" y="180" text-anchor="middle" class="sub">3 Tiers · Leo, Maya, Victoria</text>
+
+  <!-- Arrow 3 <- 4 -->
+  <line x1="718" y1="125" x2="698" y2="125" stroke="#FDE68A" stroke-width="2" marker-end="url(#skyArrow)" />
+
+  <!-- Layer 4: Self-Play Lab -->
+  <rect x="721" y="50" width="202" height="150" rx="10" class="card-hi" />
+  <rect x="765" y="62" width="114" height="18" rx="9" fill="#422006" stroke="#F5B759" stroke-width="1" />
+  <text x="822" y="74.5" text-anchor="middle" class="pill" fill="#FDE68A">SELF-PLAY LAB</text>
+  <text x="822" y="102" text-anchor="middle" class="title">Training &amp; Audit</text>
+  <text x="822" y="120" text-anchor="middle" class="path">scripts/ · aiProfiles.json</text>
+  <text x="822" y="144" text-anchor="middle" class="sub">1,740+ 4-Player Matches</text>
+  <text x="822" y="162" text-anchor="middle" class="sub">88.3% Win Rate vs Baseline</text>
+  <text x="822" y="180" text-anchor="middle" class="sub">23.0% 1P Fairness Audit</text>
+</svg>
